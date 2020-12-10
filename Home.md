@@ -1,1 +1,2 @@
-Welcome to the search-portal wiki!
+Here is a list of pages that contain research outcomes around the search-portal code:
+- [Flower metrics](Flower_metrics)
